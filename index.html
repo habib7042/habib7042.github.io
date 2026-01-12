@@ -3,15 +3,13 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="shortcut icon" type="image/png" href="root/assets/img/perfil.png">
+        <link rel="shortcut icon" type="image/png" href="assets/img/perfil.png">
         <link href="assets/css/style.css" type ="text/css" rel="stylesheet">
 
-        
         <!-- =====BOX ICONS===== -->
         <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
         <!-------Font Awesome------------->
         <script src="https://kit.fontawesome.com/5b37366be1.js" crossorigin="anonymous"></script>
-        
 
         <title>Habib's Profile</title>
     </head>
@@ -33,8 +31,13 @@
                     </ul>
                 </div>
 
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class='bx bx-menu'></i>
+                <div class="nav__btns">
+                    <!-- Theme change button -->
+                    <i class='bx bx-moon change-theme' id="theme-button"></i>
+
+                    <div class="nav__toggle" id="nav-toggle">
+                        <i class='bx bx-menu'></i>
+                    </div>
                 </div>
             </nav>
         </header>
@@ -43,19 +46,19 @@
             <!--===== HOME =====-->
             <section class="home bd-grid" id="home">
                 <div class="home__data">
-                    <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">Habib</span><br> Web Designer</h1>
+                    <h1 class="home__title">Hi,<br>I'm <span class="home__title-color">Habib</span><br> Web Designer</h1>
 
-                    <a href="https://facebook.com/habib.ahsan0" class="button">Contact</a>
+                    <a href="#contact" class="button">Contact</a>
                 </div>
 
                 <div class="home__social">
-                    <a href="www.linkedin.com/ahasanhabib444" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://facebook.com/habib.ahsan0" class="home__social-icon"><i class='bx bxl-facebook' ></i></a>
-                    <a href="https://github.com/habib7042" class="home__social-icon"><i class='bx bxl-github' ></i></a>
+                    <a href="https://www.linkedin.com/in/ahasanhabib444" class="home__social-icon" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://facebook.com/habib.ahsan0" class="home__social-icon" target="_blank"><i class='bx bxl-facebook' ></i></a>
+                    <a href="https://github.com/habib7042" class="home__social-icon" target="_blank"><i class='bx bxl-github' ></i></a>
                 </div>
 
                 <div class="home__img">
-                    <img src="https://github.com/habib7042/habib7042.github.io/blob/main/assets/img/perfil.png?raw=true" alt="">
+                    <img src="assets/img/perfil.png" alt="Profile Picture">
                 </div>
             </section>
 
@@ -65,12 +68,12 @@
 
                 <div class="about__container bd-grid">
                     <div class="about__img">
-                        <img src="https://github.com/habib7042/habib7042.github.io/blob/main/assets/img/about.jpg?raw=true" alt="">
+                        <img src="assets/img/about.jpg" alt="About Image">
                     </div>
 
                     <div>
-                        <h2 class="about__subtitle">I'am Ahasan Habib</h2>
-                        <p class="about__text">Think you for watching my profile. Over the last 4 years, I have been trying to learning Web Desige and Development. Now I am tring to build my carrier with those exprience. I can work under pressure. If you are intersted to view my profile, kindly Hair me. Thank You.
+                        <h2 class="about__subtitle">I'm Ahasan Habib</h2>
+                        <p class="about__text">Thank you for viewing my profile. Over the last 4 years, I have been trying to learn Web Design and Development. Now I am trying to build my career with this experience. I can work under pressure. If you are interested to view my profile, kindly hire me. Thank You.</p>
                     </div>
                 </div>
             </section>
@@ -81,8 +84,8 @@
 
                 <div class="skills__container bd-grid">
                     <div>
-                        <h2 class="skills__subtitle">Profesional Skills</h2>
-                        <p class="skills__text">I am good at HTML*CSS*JAVASCRIPT*BootStrap*WORDPRESS. I am also good at wordpress SEO<p>
+                        <h2 class="skills__subtitle">Professional Skills</h2>
+                        <p class="skills__text">I have experience with HTML, CSS, JavaScript, Bootstrap, and WordPress. I am also skilled in WordPress SEO.<p>
                         <div class="skills__data">
                             <div class="skills__names">
                                 <i class='bx bxl-html5 skills__icon'></i>
@@ -122,7 +125,7 @@
                         <div class="skills__data">
                             <div class="skills__names">
                                 <i class='fab fa-bootstrap skills__icon'></i>
-                                <span class="skills__name">BootStrap</span>
+                                <span class="skills__name">Bootstrap</span>
                             </div>
                             <div class="skills__bar skills__ux">
 
@@ -134,7 +137,7 @@
                         <div class="skills__data">
                             <div class="skills__names">
                                 <i class="fab fa-wordpress skills__icon"></i>
-                                <span class="skills__name">Wordpress</span>
+                                <span class="skills__name">WordPress</span>
                             </div>
                             <div class="skills__bar skills__ux">
 
@@ -184,8 +187,8 @@
                 <div class="contact__container bd-grid">
                     <form action="" class="contact__form">
                         <input type="text" placeholder="Name" class="contact__input">
-                        <input type="mail" placeholder="Email" class="contact__input">
-                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
+                        <input type="email" placeholder="Email" class="contact__input">
+                        <textarea name="" id="" cols="0" rows="10" class="contact__input" placeholder="Message"></textarea>
                         <input type="button" value="Submit" class="contact__button button">
                     </form>
                 </div>
@@ -196,12 +199,12 @@
         <footer class="footer">
             <p class="footer__title">MD Ahasan Habib</p>
             <div class="footer__social">
-                <a href="https://m.me/habib.ahsan0" class="footer__icon"><i class='bx bxl-messenger' ></i></a>
-                <a href="https://instagram.com/habib_ahsan0" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
-                <a href="https://twitter.com/habib_vhai" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
+                <a href="https://m.me/habib.ahsan0" class="footer__icon" target="_blank"><i class='bx bxl-messenger' ></i></a>
+                <a href="https://instagram.com/habib_ahsan0" class="footer__icon" target="_blank"><i class='bx bxl-instagram' ></i></a>
+                <a href="https://twitter.com/habib_vhai" class="footer__icon" target="_blank"><i class='bx bxl-twitter' ></i></a>
             </div>
             <p>&#169; 2020 copyright all right reserved</p>
-            
+
              <!-- Messenger Chat plugin Code -->
     <div id="fb-root"></div>
 
@@ -233,12 +236,12 @@
 
         <!--===== SCROLL REVEAL =====-->
         <script src="https://unpkg.com/scrollreveal"></script>
-       
+
 
         <!--===== MAIN JS =====-->
         <script src="assets/js/main.js"></script>
-        
-       
-        
+
+
+
     </body>
 </html>
